@@ -1,0 +1,25 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="BVN.nl" tvg-name="BVN" tvg-country="BQ;CW;AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ZU5MdHj.png" group-title="General",BVN
+https://bvn-hls-cdn.streamgate.nl/bvn/live.m3u8
+
+#EXTINF:-1 tvg-id="TeleAruba.aw" tvg-name="TeleAruba" tvg-country="AW" tvg-language="Papiamento" tvg-logo="https://i.imgur.com/D2R2ylN.png" group-title="General",TeleAruba
+https://stream.telvista.net/telearuba/telearuba/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CBA-TV.cw" tvg-name="CBA TV" tvg-country="CW" tvg-language="Papiamento" tvg-logo="" group-title="General",CBA TV
+https://593b04c4c5670.streamlock.net/8/8/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleCuracao.cw" tvg-name="TeleCuraçao" tvg-country="CW" tvg-language="Papiamento" tvg-logo="https://i.imgur.com/W7Vbms3.png" group-title="General",TeleCuraçao
+https://593b04c4c5670.streamlock.net/telecuracao/telecuracao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Direct107.aw" tvg-name="Direct107" tvg-country="AW" tvg-language="Papiamento" tvg-logo="" group-title="General",Direct 107
+https://stream2.surflinehost.com/Direct107/Direct107/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioTVDigital.aw" tvg-name="Radio TV Digital" tvg-country="AW" tvg-language="Papiamento" tvg-logo="" group-title="General",Radio TV Digital
+https://video01.logicahost.com.br/radiotvdigital/radiotvdigital/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PBA-TV.cw" tvg-name="PBA TV" tvg-country="CW" tvg-language="Papiamento" tvg-logo="" group-title="General",PBA TV
+https://593b04c4c5670.streamlock.net/5/5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IslaTV.cw" tvg-name="Isla TV" tvg-country="CW" tvg-language="Papiamento" tvg-logo="" group-title="General",Isla TV
+https://593b04c4c5670.streamlock.net/islatv/islatv/playlist.m3u8
